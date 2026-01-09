@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 7 - Responsive Design</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header, footer {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+        }
+
+        .box {
+            width: 45%;
+            background-color: #f2f2f2;
+            padding: 20px;
+            font-size: 18px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .box {
+                width: 100%;
+                margin-bottom: 15px;
+                font-size: 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 22px;
+            }
+
+            .box {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Responsive Web Page</h1>
+</header>
+
+<section class="container">
+    <div class="box">
+        <h2>Column 1</h2>
+        <p>This is content for column one.</p>
+    </div>
+
+    <div class="box">
+        <h2>Column 2</h2>
+        <p>This is content for column two.</p>
+    </div>
+</section>
+
+<section class="image-section">
+    <img src="https://via.placeholder.com/600" alt="Responsive example image">
+</section>
+
+<footer>
+    <p>© 2026 Responsive Design Task</p>
+</footer>
+
+</body>
+</html>
